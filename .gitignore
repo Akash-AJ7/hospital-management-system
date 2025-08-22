@@ -1,0 +1,6 @@
+# Ignore compiled files
+*.class
+*.jar
+
+# Ignore VS Code settings
+.vscode/
